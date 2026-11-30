@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="다면체와 회전체의 성질을 입체 모형으로 탐구하는 중학교 수학 학습 자료">
+<title>다면체와 회전체 · 중학교 수학 [9수03-07]</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="mast"><div class="wrap mast-inner">
+<a class="brand" href="#top">도형과 측정 <span>중학교 수학</span></a>
+<nav aria-label="주 메뉴"><a href="#explore">입체 탐구</a><a href="#quiz">퀴즈</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="title"><div class="wrap hero-content lesson-hero"><div>
+<p class="eyebrow">2022 개정 교육과정 · [9수03-07]</p>
+<h1 id="title">다면체와<br>회전체</h1>
+<p class="hero-summary">구체적인 모형이나 공학 도구를 이용하여 다면체와 회전체의 성질을 탐구하고, 이를 설명할 수 있다.</p>
+<div class="actions"><a class="button bright" href="#explore">입체 모형 탐구 ↓</a><a class="button ghost" href="#quiz">퀴즈 풀기 ↓</a></div>
+</div><aside class="schedule"><h2>관찰할 성질</h2><ul><li>다면체의 면·모서리·꼭짓점</li><li>회전축과 회전체의 단면</li></ul></aside></div>
+<a class="hero-rail" href="#explore" aria-label="입체 탐구로 이동">↓</a></section>
+<section id="explore" class="wrap section" aria-labelledby="explore-title">
+<h2 id="explore-title">입체 모형 탐구</h2>
+<p>모형을 고르고 각도를 바꿔 보세요. 탐구 질문에 먼저 답한 뒤 관찰 결과를 확인하세요.</p>
+<div class="selectors solids" role="group" aria-label="입체 모형 선택">
+<button type="button" data-solid="cube" aria-pressed="true">정육면체</button>
+<button type="button" data-solid="prism" aria-pressed="false">삼각기둥</button>
+<button type="button" data-solid="cylinder" aria-pressed="false">원기둥</button>
+<button type="button" data-solid="cone" aria-pressed="false">원뿔</button>
+</div>
+<div class="explorer">
+<div class="model-panel">
+<canvas id="model" width="560" height="400" role="img" aria-label="정육면체 입체 모형">정육면체와 삼각기둥의 모서리 및 원기둥과 원뿔의 회전축은 오른쪽 탐구 설명에서도 확인할 수 있습니다.</canvas>
+<div class="model-controls">
+<label for="angle">보기 각도</label><input id="angle" type="range" min="0" max="360" value="30"><output id="degrees" for="angle">30°</output>
+<label class="section-toggle" id="section-option" hidden><input id="slice" type="checkbox"> 회전축에 수직인 단면 표시</label>
+</div>
+</div>
+<div class="observation" aria-live="polite">
+<p class="eyebrow" id="family">다면체</p><h3 id="solid-name">정육면체</h3>
+<p id="task">색으로 구분한 면을 포함하여 면, 모서리, 꼭짓점의 개수를 각각 세어 보세요.</p>
+<details id="reveal"><summary>관찰 결과 확인</summary><p id="explanation">정사각형인 면 6개, 모서리 12개, 꼭짓점 8개입니다.</p></details>
+</div></div>
+<details class="concept"><summary>다면체와 회전체 비교</summary><p>다면체는 다각형인 면으로만 둘러싸인 입체도형입니다. 회전체는 평면도형을 한 직선 둘레로 한 바퀴 돌려 만든 입체도형입니다. 원기둥과 원뿔은 옆면이 곡면이므로 다면체가 아닙니다.</p></details>
+<noscript><p>모형 조작과 퀴즈 채점을 사용하려면 JavaScript를 켜 주세요.</p></noscript>
+</section>
+<section id="quiz" class="section quiz" aria-labelledby="quiz-title"><div class="wrap">
+<h2 id="quiz-title">탐구 퀴즈</h2>
+<p>모형에서 관찰한 성질을 근거로 답을 골라 보세요.</p>
+<form id="quiz-form">
+<div id="questions"></div>
+<div class="actions"><button class="button dark" type="submit">채점하기</button><button class="button light" type="reset">다시 풀기</button></div>
+<p id="score" role="status"></p>
+</form>
+<details class="concept"><summary>설명하기 · 원기둥과 원뿔의 단면</summary><p>회전축에 수직으로 자른 단면이 두 모형에서 어떻게 같은지, 자르는 높이를 바꾸면 무엇이 달라지는지 말해 보세요.</p>
+<details><summary>예시 답안</summary><p>두 입체 모두 내부를 회전축에 수직으로 자르면 원이 나옵니다. 원기둥은 높이를 바꿔도 반지름이 같고, 원뿔은 꼭짓점에 가까울수록 반지름이 작습니다.</p></details></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&amp;boardSeq=93458&amp;lev=0&amp;m=0302">교육부 고시 제2022-33호 · 별책 8 수학과 교육과정</a><a href="#top">맨 위로 ↑</a></div></footer>
+</body>
+</html>
